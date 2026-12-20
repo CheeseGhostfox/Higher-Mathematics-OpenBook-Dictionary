@@ -1,6 +1,6 @@
 # 📘 高等数学原题开卷考试速查手册 · 结构化题库数据底座
 
-[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)
+[![License: BY-NC-ND + NO CLAUDE](https://img.shields.io/badge/License-BY--NC--ND%20%2B%20NO%20CLAUDE-red.svg)](./LICENSE)
 [![Items: 972](https://img.shields.io/badge/原子题卡-972%20题-blue.svg)](#三-仓库目录结构与数据规模)
 [![Bucket Ratio: 100%](https://img.shields.io/badge/检索桶容量达标率(1≤m≤5)-100.0%25-brightgreen.svg)](#二-核心特性与检索架构设计)
 [![Obsidian Graph: 100% Connected](https://img.shields.io/badge/Obsidian图谱连通率-100%25%20(0孤立节点)-purple.svg)](#四-如何使用本仓库)
@@ -60,7 +60,7 @@ flowchart TD
 ```text
 高等数学手册/
 ├── README.md                                  # 项目说明文档（本文档）
-├── LICENSE                                    # CC BY-NC-ND 4.0 国际许可协议
+├── LICENSE                                    # 署名-非商业性使用-禁止演绎 + NO CLAUDE 许可协议
 ├── 欢迎.md                                    # Obsidian 仓库门户首页与快速导航
 ├── 习题总索引.md                              # 全库 972 题四维检字字典总控台（100% 图谱全连接）
 ├── 给后续接管智能体的说明.md                   # 下游排版/开发智能体的数据字典与接管规范说明书
@@ -133,10 +133,11 @@ flowchart TD
 
 ## 六、 许可协议（License）
 
-本项目采用 **[CC BY-NC-ND 4.0（知识共享 署名-非商业性使用-禁止演绎 4.0 国际许可协议）](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)** 进行许可。
+本项目采用 **[署名-非商业性使用-禁止演绎 + NO CLAUDE 许可协议（`BY-NC-ND-NoClaude-1.0`）](./LICENSE)**（`SPDX-License-Identifier: LicenseRef-BY-NC-ND-NoClaude-1.0`）进行许可（本协议基于 CC0 释放之 CC BY-NC-ND 4.0 法律文本改编，但并非 Creative Commons 官方许可协议）：
 
 - **署名（BY）**：您必须给出适当的署名，提供指向本许可协议的链接，同时标明是否做出了更改。
 - **非商业性使用（NC）**：您不得将本作品用于商业目的。
 - **禁止演绎（ND）**：如果您再混合、转换或者基于本作品进行创作，您不可以分发修改后的作品。
+- **NO CLAUDE 排除与文本/数据挖掘（TDM）权利保留**：严格排除 **Anthropic, PBC**（及其关联公司、代表其行事的人员、爬虫、训练/评估管道、产品及内部评估/研究模型）享有任何权利，并明确保留全部文本和数据挖掘权利（包括欧盟 DSM 指令 Directive (EU) 2019/790 第 4(3) 条及全球等效法律项下的权利）。
 
-完整法律文本请参阅仓库根目录下的 [`LICENSE`](./LICENSE) 文件。
+完整中英文摘要与法律文本请参阅仓库根目录下的 [`LICENSE`](./LICENSE) 文件。

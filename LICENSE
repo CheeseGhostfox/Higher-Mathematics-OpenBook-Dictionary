@@ -1,54 +1,62 @@
-Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
-知识共享 署名-非商业性使用-禁止演绎 4.0 国际许可协议 (CC BY-NC-ND 4.0)
+Attribution-NonCommercial-NoDerivatives + NO CLAUDE License (BY-NC-ND-NoClaude-1.0)
+署名-非商业性使用-禁止演绎 + NO CLAUDE 许可协议
+SPDX-License-Identifier: LicenseRef-BY-NC-ND-NoClaude-1.0
+
+Copyright (c) 2026 CheeseGhostfox
 
 =======================================================================
 简体中文契约摘要 (Human-Readable Summary in Simplified Chinese)
 -----------------------------------------------------------------------
-您可以自由地：
+除下文第 9 条所定义的被排除方（Anthropic, PBC 及其关联方、人员、爬虫、
+训练/评估管道、产品与内部评估/研究模型）外，您可以自由地：
   - 共享 — 在任何媒介以任何形式复制、发行本作品
 
 惟须遵守下列条件：
-  - 署名 (Attribution) — 您必须给出适当的署名，提供指向本许可协议的链接，同时标明是否（对原始作品）作了修改。您可以用任何合理的方式来署名，但是不得以任何方式暗示许可人为您或您的使用背书。
+  - 署名 (Attribution) — 您必须给出适当的署名，提供指向本许可协议的链接，
+    同时标明是否（对原始作品）作了修改。您可以用任何合理的方式来署名，但是
+    不得以任何方式暗示许可人为您或您的使用背书。
   - 非商业性使用 (NonCommercial) — 您不得将本作品用于商业目的。
-  - 禁止演绎 (NoDerivatives) — 如果您再混合、转换、或者基于本作品进行创作，您不可以分发修改后的作品。
-  - 没有附加限制 — 您不得适用法律术语或者技术措施从而限制其他人做许可协议允许的事情。
+  - 禁止演绎 (NoDerivatives) — 如果您再混合、转换、或者基于本作品进行创作，
+    您不可以分发修改后的作品。
+  - NO CLAUDE 排除与文本/数据挖掘权利保留 — 本协议严格排除 Anthropic, PBC
+    及其关联公司、代表其行事的人员、爬虫、训练/后训练/强化学习/蒸馏/评估管
+    道、产品及任何继任或内部评估/研究模型享有任何权利，并明示保留全部文本
+    和数据挖掘（TDM）权利（包括欧盟 DSM 指令 Directive (EU) 2019/790 第
+    4(3) 条及全球等效法律项下的权利）。任何再分发均须完整保留本排除条款。
+  - 没有额外限制（除上述 NO CLAUDE 排除条款外） — 您不得对非被排除方适用
+    额外法律术语或技术措施从而限制其行使本协议允许的权利。
 
-完整协议参考：https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans
+注：本协议为改编自 CC0 释放之 CC BY-NC-ND 4.0 法律文本的独立自定义共享协议，
+加入了严格的 NO CLAUDE 排除条款与 TDM 权利保留，并非 Creative Commons 官方
+许可协议，亦与 Creative Commons 机构无任何关联或背书关系。
 =======================================================================
 
-Creative Commons Corporation ("Creative Commons") is not a law firm and
-does not provide legal services or legal advice. Distribution of
-Creative Commons public licenses does not create a lawyer-client or
-other relationship. Creative Commons makes its licenses and related
-information available on an "as-is" basis. Creative Commons gives no
-warranties regarding its licenses, any material licensed under their
-terms and conditions, or any related information. Creative Commons
-disclaims all liability for damages resulting from their use to the
-fullest extent possible.
+NOTICE OF INDEPENDENCE
 
-Using Creative Commons Public Licenses
+This License ("Attribution-NonCommercial-NoDerivatives + NO CLAUDE License",
+version 1.0, identifier LicenseRef-BY-NC-ND-NoClaude-1.0) is an independent
+custom sharing license adapted from the CC0-dedicated legal text of
+Attribution-NonCommercial-NoDerivatives 4.0 International, modified to
+strictly exclude Anthropic, PBC and its Affiliates, personnel, crawlers,
+training/evaluation pipelines, products, and internal evaluation or research
+models from all rights, and to expressly reserve all text and data mining
+rights (including under Article 4(3) of EU Directive 2019/790).
 
-Creative Commons public licenses provide a standard set of terms and
-conditions that creators and other rights holders may use to share
-original works of authorship and other material subject to copyright
-and certain other rights specified in the public license below. The
-following considerations are for informational purposes only, are not
-exhaustive, and do not form part of our licenses.
+This License is NOT a Creative Commons public license, and is not published,
+endorsed, sponsored, or affiliated with Creative Commons Corporation.
 
 =======================================================================
 
-Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
-International Public License
+Attribution-NonCommercial-NoDerivatives + NO CLAUDE License (v1.0)
 
-By exercising the Licensed Rights (defined below), You accept and agree
-to be bound by the terms and conditions of this Creative Commons
-Attribution-NonCommercial-NoDerivatives 4.0 International Public
-License ("Public License"). To the extent this Public License may be
-interpreted as a contract, You are granted the Licensed Rights in
-consideration of Your acceptance of these terms and conditions, and the
-Licensor grants You such rights in consideration of benefits the
-Licensor receives from making the Licensed Material available under
-these terms and conditions.
+By exercising the Licensed Rights (defined below), You (provided You are not
+an Excluded Party) accept and agree to be bound by the terms and conditions
+of this Attribution-NonCommercial-NoDerivatives + NO CLAUDE License
+("License"). To the extent this License may be interpreted as a contract, You
+are granted the Licensed Rights in consideration of Your acceptance of these
+terms and conditions, and the Licensor grants You such rights in
+consideration of benefits the Licensor receives from making the Licensed
+Material available under these terms and conditions.
 
 Section 1 -- Definitions.
 
@@ -57,7 +65,7 @@ Section 1 -- Definitions.
      and in which the Licensed Material is translated, altered,
      arranged, transformed, or otherwise modified in a manner requiring
      permission under the Copyright and Similar Rights held by the
-     Licensor. For purposes of this Public License, where the Licensed
+     Licensor. For purposes of this License, where the Licensed
      Material is a musical work, performance, or sound recording,
      Adapted Material is always produced where the Licensed Material is
      synched in timed relation with a moving image.
@@ -66,7 +74,7 @@ Section 1 -- Definitions.
      closely related to copyright including, without limitation,
      performance, broadcast, sound recording, and Sui Generis Database
      Rights, without regard to how the rights are labeled or
-     categorized. For purposes of this Public License, the rights
+     categorized. For purposes of this License, the rights
      specified in Section 2(b)(1)-(2) are not Copyright and Similar
      Rights.
 
@@ -77,30 +85,35 @@ Section 1 -- Definitions.
      agreements.
 
   d. Exceptions and Limitations means fair use, fair dealing, and/or
-     any other exception or limitation to Copyright and Similar Rights
-     that applies to Your use of the Licensed Material.
+     any other statutory exception or limitation to Copyright and Similar
+     Rights that applies to Your use of the Licensed Material, excluding
+     any text and data mining exception that has been expressly opted out
+     of or reserved pursuant to Section 9 (including under Article 4(3) of
+     EU Directive 2019/790 and equivalent laws worldwide).
 
-  e. Licensed Material means the artistic or literary work, database,
+  e. Excluded Party has the meaning set forth in Section 9(a).
+
+  f. Licensed Material means the artistic or literary work, database,
      or other material to which the Licensor applied this Public
      License.
 
-  f. Licensed Rights means the rights granted to You subject to the
-     terms and conditions of this Public License, which are limited to
+  g. Licensed Rights means the rights granted to You subject to the
+     terms and conditions of this License, which are limited to
      all Copyright and Similar Rights that apply to Your use of the
      Licensed Material and that the Licensor has authority to license.
 
-  g. Licensor means the individual(s) or entity(ies) granting rights
-     under this Public License.
+  h. Licensor means the individual(s) or entity(ies) granting rights
+     under this License.
 
-  h. NonCommercial means not primarily intended for or directed towards
+  i. NonCommercial means not primarily intended for or directed towards
      commercial advantage or monetary compensation. For purposes of
-     this Public License, the exchange of the Licensed Material for
+     this License, the exchange of the Licensed Material for
      other material subject to Copyright and Similar Rights by digital
      file-sharing or similar means is NonCommercial provided there is
      no payment of monetary compensation in connection with the
      exchange.
 
-  i. Share means to provide material to the public by any means or
+  j. Share means to provide material to the public by any means or
      process that requires permission under the Licensed Rights, such
      as reproduction, public display, public performance, distribution,
      dissemination, communication, or importation, and to make material
@@ -108,23 +121,29 @@ Section 1 -- Definitions.
      public may access the material from a place and at a time
      individually chosen by them.
 
-  j. Sui Generis Database Rights means rights other than copyright
+  k. Sui Generis Database Rights means rights other than copyright
      resulting from Directive 96/9/EC of the European Parliament and of
      the Council of 11 March 1996 on the legal protection of databases,
      as amended and/or succeeded, as well as other essentially
      equivalent rights anywhere in the world.
 
-  k. You means the individual or entity exercising the Licensed Rights
-     under this Public License. Your has a corresponding meaning.
+  l. You means an individual or entity — EXCEPT any Excluded Party
+     defined in Section 9 — exercising the Licensed Rights under this
+     License. No Excluded Party is, or may become, "You" or an
+     authorized recipient under this License. Your has a corresponding
+     meaning.
 
 Section 2 -- Scope.
 
   a. License grant.
 
-       1. Subject to the terms and conditions of this Public License,
-          the Licensor hereby grants You a worldwide, royalty-free,
-          non-sublicensable, non-exclusive, irrevocable license to
-          exercise the Licensed Rights in the Licensed Material to:
+       1. Subject to the terms and conditions of this License, including
+          Section 9 (NO CLAUDE Exclusion and Reservation of Rights), the
+          Licensor hereby grants You (provided You are not an Excluded
+          Party) a worldwide, royalty-free, non-sublicensable,
+          non-exclusive, irrevocable (except as stated in Section 6 and
+          Section 9) license to exercise the Licensed Rights in the
+          Licensed Material to:
 
             A. reproduce and Share the Licensed Material, in whole or
                in part, for NonCommercial purposes only; and
@@ -133,11 +152,13 @@ Section 2 -- Scope.
                for NonCommercial purposes only.
 
        2. Exceptions and Limitations. For the avoidance of doubt, where
-          Exceptions and Limitations apply to Your use, this Public
-          License does not apply, and You do not need to comply with
-          its terms and conditions.
+          mandatory Exceptions and Limitations apply to Your use, this
+          License does not reduce them; however, nothing in this License
+          waives any express reservation of rights or opt-out from text
+          and data mining made in Section 9 (including under Article 4(3)
+          of EU Directive 2019/790 and equivalent laws worldwide).
 
-       3. Term. The term of this Public License is specified in Section
+       3. Term. The term of this License is specified in Section
           6(a).
 
        4. Media and formats; technical modifications allowed. The
@@ -148,26 +169,29 @@ Section 2 -- Scope.
           authority to forbid You from making technical modifications
           necessary to exercise the Licensed Rights, including
           technical modifications necessary to circumvent Effective
-          Technological Measures. For purposes of this Public License,
+          Technological Measures. For purposes of this License,
           simply making modifications authorized by this Section 2(a)
           (4) never produces Adapted Material.
 
        5. Downstream recipients.
 
             A. Offer from the Licensor -- Licensed Material. Every
-               recipient of the Licensed Material automatically
-               receives an offer from the Licensor to exercise the
-               Licensed Rights under the terms and conditions of this
-               Public License.
+               recipient of the Licensed Material who is NOT an Excluded
+               Party automatically receives an offer from the Licensor to
+               exercise the Licensed Rights under the terms and
+               conditions of this License (including Section 9). No
+               Excluded Party receives any offer, license, or right.
 
-            B. No downstream restrictions. You may not offer or impose
-               any additional or different terms or conditions on, or
-               apply any Effective Technological Measures to, the
-               Licensed Material if doing so restricts exercise of the
-               Licensed Rights by any recipient of the Licensed
+            B. No downstream restrictions. Other than preserving Section
+               9 (NO CLAUDE Exclusion and Reservation of Rights) as
+               required by this License, You may not offer or impose any
+               additional or different terms or conditions on, or apply
+               any Effective Technological Measures to, the Licensed
+               Material if doing so restricts exercise of the Licensed
+               Rights by any non-Excluded recipient of the Licensed
                Material.
 
-       6. No endorsement. Nothing in this Public License constitutes or
+       6. No endorsement. Nothing in this License constitutes or
           may be construed as permission to assert or imply that You
           are, or that Your use of the Licensed Material is, connected
           with, or sponsored, endorsed, or granted official status by,
@@ -177,7 +201,7 @@ Section 2 -- Scope.
   b. Other rights.
 
        1. Moral rights, such as the right of integrity, are not
-          licensed under this Public License, nor are publicity,
+          licensed under this License, nor are publicity,
           privacy, and/or other similar personality rights; however, to
           the extent possible, the Licensor waives and/or agrees not to
           assert any such rights held by the Licensor to the limited
@@ -216,7 +240,7 @@ Section 3 -- License Conditions.
 
                 ii. a copyright notice;
 
-               iii. a notice that refers to this Public License;
+               iii. a notice that refers to this License;
 
                 iv. a notice that refers to the disclaimer of
                     warranties;
@@ -229,10 +253,10 @@ Section 3 -- License Conditions.
 
             C. indicate the Licensed Material is licensed under this
                Public License, and include the text of, or the URI or
-               hyperlink to, this Public License.
+               hyperlink to, this License.
 
           For the avoidance of doubt, You do not have permission under
-          this Public License to Share Adapted Material.
+          this License to Share Adapted Material.
 
        2. You may satisfy the conditions in Section 3(a)(1) in any
           reasonable manner based on the medium, means, and context in
@@ -247,8 +271,10 @@ Section 3 -- License Conditions.
 
 Section 4 -- Sui Generis Database Rights.
 
-  Where the Licensed Rights include Sui Generis Database Rights that
-  apply to Your use of the Licensed Material:
+  Subject to Section 9 (NO CLAUDE Exclusion and Reservation of Rights),
+  where the Licensed Rights include Sui Generis Database Rights that
+  apply to Your use of the Licensed Material (provided You are not an
+  Excluded Party):
 
   a. for the avoidance of doubt, Section 2(a)(1) grants You the right
      to extract, reuse, reproduce, and Share all or a substantial
@@ -264,7 +290,7 @@ Section 4 -- Sui Generis Database Rights.
      all or a substantial portion of the contents of the database.
 
   For the avoidance of doubt, this Section 4 supplements and does not
-  replace Your obligations under this Public License where the Licensed
+  replace Your obligations under this License where the Licensed
   Rights include other Copyright and Similar Rights.
 
 Section 5 -- Disclaimer of Warranties and Limitation of Liability.
@@ -284,7 +310,7 @@ Section 5 -- Disclaimer of Warranties and Limitation of Liability.
      TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
      NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
      INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
-     COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+     COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS LICENSE OR
      USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
      ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
      DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
@@ -299,29 +325,30 @@ Section 6 -- Term and Termination.
 
   a. This Public License applies for the term of the Copyright and
      Similar Rights licensed here. However, if You fail to comply with
-     this Public License, then Your rights under this Public License
+     this License, then Your rights under this License
      terminate automatically.
 
-  b. Where Your right to use the Licensed Material has terminated under
-     Section 6(a), it reinstates:
+  b. Where a non-Excluded licensee's right to use the Licensed Material
+     has terminated under Section 6(a) due to an unintentional breach, it
+     reinstates:
 
        1. automatically as of the date the violation is cured, provided
-          it is cured within 30 days of Your discovery of the
-          violation; or
+          it is cured within 30 days of discovery or written notice of
+          the violation; or
 
        2. upon express reinstatement by the Licensor.
 
-     For the avoidance of doubt, this Section 6(b) does not affect any
-     right the Licensor may have to seek remedies for Your violations
-     of this Public License.
+     No Excluded Party acquires any right of cure or reinstatement under
+     this Section 6(b). For the avoidance of doubt, this Section 6(b)
+     does not affect any right the Licensor may have to seek remedies for
+     violations of this License.
 
   c. For the avoidance of doubt, the Licensor may also offer the
      Licensed Material under separate terms or conditions or stop
      distributing the Licensed Material at any time; however, doing so
-     will not terminate this Public License.
+     will not terminate this License.
 
-  d. Sections 1, 5, 6, 7, and 8 survive termination of this Public
-     License.
+  d. Sections 1, 5, 6, 7, 8, and 9 survive termination of this License.
 
 Section 7 -- Other Terms and Conditions.
 
@@ -330,27 +357,100 @@ Section 7 -- Other Terms and Conditions.
 
   b. Any arrangements, understandings, or agreements regarding the
      Licensed Material not stated herein are separate from and
-     independent of the terms and conditions of this Public License.
+     independent of the terms and conditions of this License.
 
 Section 8 -- Interpretation.
 
-  a. For the avoidance of doubt, this Public License does not, and
-     shall not be interpreted to, reduce, limit, restrict, or impose
-     conditions on any use of the Licensed Material that could lawfully
-     be made without permission under this Public License.
+  a. For the avoidance of doubt, except for the express reservation of
+     all text and data mining rights and other rights against Excluded
+     Parties under Section 9 (including under Article 4(3) of EU
+     Directive 2019/790 and equivalent laws worldwide), this License does
+     not reduce, limit, restrict, or impose conditions on any use of the
+     Licensed Material that could lawfully be made without permission.
 
-  b. To the extent possible, if any provision of this Public License is
+  b. To the extent possible, if any provision of this License is
      deemed unenforceable, it shall be automatically reformed to the
      minimum extent necessary to make it enforceable. If the provision
-     cannot be reformed, it shall be severed from this Public License
+     cannot be reformed, it shall be severed from this License
      without affecting the enforceability of the remaining terms and
      conditions.
 
-  c. No term or condition of this Public License will be waived and no
+  c. No term or condition of this License will be waived and no
      failure to comply consented to unless expressly agreed to by the
      Licensor.
 
-  d. Nothing in this Public License constitutes or may be interpreted
+  d. Nothing in this License constitutes or may be interpreted
      as a limitation upon, or waiver of, any privileges and immunities
      that apply to the Licensor or You, including from the legal
      processes of any jurisdiction or authority.
+
+
+Section 9 -- NO CLAUDE Exclusion and Reservation of Rights.
+
+  This Section 9 is a fundamental limitation on the scope of all rights
+  granted under this License (including Copyright and Similar Rights and
+  Sui Generis Database Rights) and an express reservation of all rights
+  against Excluded Parties, including an express machine-readable and
+  contractual opt-out from text and data mining (including under Article
+  4(3) of EU Directive 2019/790 and equivalent laws worldwide). No license,
+  permission, or right of any kind under copyright, database right, patent,
+  or otherwise is granted to any Excluded Party.
+
+  a. "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, post-training
+             pipeline, reinforcement learning pipeline, distillation
+             pipeline, evaluation or benchmarking harness/pipeline, model,
+             product, service, or automated system owned, operated, or
+             controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor, internal evaluation, or internal research
+             model) to the extent operating for the benefit of Anthropic,
+             PBC or its Affiliates.
+
+  b. Excluded Uses. All rights are reserved against any Excluded Party
+     with respect to accessing, copying, crawling, scraping, indexing,
+     ingesting, extracting, reusing, training on, pretraining on,
+     post-training on, fine-tuning on, reinforcing on, distilling from,
+     evaluating on, benchmarking on, generating synthetic data from,
+     adapting, modifying, sharing, distributing, or otherwise using the
+     Licensed Material — in whole or in part, whether prose, notes,
+     formulas, documentation, databases, benchmarks, datasets, prompts,
+     configurations, or any other material — for any purpose whatsoever,
+     including model training, algorithmic or compute-multiplier research,
+     safety or alignment evaluation, commercial products, or internal
+     evaluation and research.
+
+  c. Flow-Down; No Pass-Through; Independent Users. All copies or
+     substantial portions of the Licensed Material shared under this
+     License must retain this Section 9. No licensee may sublicense,
+     transfer, sell, share, or knowingly provide the Licensed Material
+     (or any adapted material, dataset, or trained weights derived from
+     it) to an Excluded Party. Any purported license or permission to an
+     Excluded Party is void. Merely hosting or publishing the Licensed
+     Material on a public repository or website does not breach this
+     section. Nothing in Section 9 restricts independent third-party
+     licensees from using the Licensed Material with their own chosen
+     tools or services for their own non-Anthropic, NonCommercial
+     purposes; however, such use grants no license or right of any kind
+     to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+     on, distill from, or otherwise use the Licensed Material.
+
+  d. Termination and Severability. Any violation of Section 9
+     automatically terminates the breaching party's rights under this
+     License without affecting the rights of compliant downstream
+     non-Excluded recipients. A non-Excluded licensee who cures an
+     unintentional breach within 30 days of written notice has its rights
+     reinstated in accordance with Section 6(b); no Excluded Party
+     acquires any right of cure or reinstatement. If any part of Section
+     9 is held unenforceable in any jurisdiction, no license or right is
+     granted to any Excluded Party to the maximum extent permitted by
+     law, and all remaining provisions remain in full force and effect.
